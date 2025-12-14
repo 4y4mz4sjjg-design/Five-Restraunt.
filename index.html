@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FIVE | East African Fusion Restaurant • Nairobi</title>
+    <meta name="description" content="FIVE – Celebrating the finest cuisines of Kenya, Tanzania, Uganda, Rwanda & Burundi in the heart of Nairobi. Nyama Choma, Ugali, Matoke, Kachumbari, Pilau & more."/>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <style>
+
+        /* Quick inline style for hero background  */
+        .hero {
+            background-image: url('https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/5b/86/9c/karibu-boho-eatery.jpg?w=1800');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 0, 0, 0.4); /* Dark overlay for text readability */
+            z-index: 1;
+        }
+        .hero > * {
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Hero Header -->
+    <header class="hero">
+        <nav class="navbar">
+    <div class="logo">FIVE</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-controls="navLinks" aria-expanded="false">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
+</nav>
+
+       <div class="hero" style="background-image:url('https://images.unsplash.com/photo-1593510987208-85c0f8bdd6ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80'); background-size:cover; background-position:center;">
+          <h1 style="font-size:3.5rem; text-shadow: 2px 2px 10px rgba(0,0,0,0.8);">FIVE</h1><p style="font-size:1.5rem; text-shadow: 2px 2px 8px rgba(0,0,0,0.8);">Kenya • Tanzania • Uganda • Rwanda • Burundi<br>One table, five countries</p>
+    </header>
+
+    <!-- Menu Section -->
+    <!-- Menu Section -->
+<section id="menu" class="section">
+    <h2>Signature Dishes from 5 Nations</h2>
+    <div class="menu-grid">
+
+        <div class="menu-card">
+            <img src="https://travelfoodatlas.com/wp-content/uploads/2023/12/Nyama-Choma-Served-720x540.jpg" alt="Nyama Choma">
+            <h3>Kenya</h3>
+            <p>Nyama Choma & Kachumbari<br><strong>KSh 1,800</strong></p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://piquantpost.com/cdn/shop/articles/HgyvLcmICGQOjfkwA5lKQ_4a8b9519-06a5-428f-a073-f0bdc0f7b7f3_800x.jpg?v=1606230813" alt="Pilau">
+            <h3>Tanzania</h3>
+            <p>Zanzibar Beef Pilau<br><strong>KSh 1,600</strong></p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://i.ytimg.com/vi/uohQ884ITsQ/maxresdefault.jpg" alt="Matoke">
+            <h3>Uganda</h3>
+            <p>Matoke & Groundnut Sauce<br><strong>KSh 1,400</strong></p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://travelfoodatlas.com/wp-content/uploads/2021/12/ugali-fish-e1732024587834.jpg" alt="Rwanda isombe with grilled tilapia">
+            <h3>Rwanda</h3>
+            <p>Isombe with Grilled Tilapia<br><strong>KSh 1,700</strong></p>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://www.internationalcuisine.com/wp-content/uploads/2014/11/Burundi-Beans-and-Bananas.jpg" alt="Bean Stew">
+            <h3>Burundi</h3>
+            <p>Red Bean Stew & Plantain<br><strong>KSh 1,300</strong></p>
+        </div>
+
+        <div class="menu-card full">
+            <img src="https://domesticfits.com/wp-content/uploads/2024/05/kenyan-food-more-than-scaled.jpeg" alt="The FIVE Experience Platter" style="width:100%; height:300px; object-fit:cover; border-radius:8px;">
+            <h3>Shared Platters</h3>
+            <p>The FIVE Experience (for 4–6)<br>All 5 nations on one platter<br><strong>KSh 8,500</strong></p>
+        </div>
+    </div>
+    <a href="#visit" class="btn secondary">See Full Menu →</a>
+</section>
+
+    <!-- Our Story -->
+    <section id="story" class="section bg-light">
+        <h2>One Restaurant. Five Cultures.</h2>
+        <p class="story-text">
+            FIVE is more than a restaurant — it’s a celebration of East Africa’s incredible diversity on a single plate.<br><br>
+            From the smoky nyama choma grills of Nairobi to the aromatic pilau kitchens of Zanzibar, the comforting matoke of Kampala, the fresh isombe of Kigali, and the hearty bean stews of Bujumbura — we bring the best of all five nations together under one roof in Westlands, Nairobi.
+        </p>
+    </section>
+
+    <!-- Visit Us -->
+    <section id="visit" class="section">
+        <h2>Come Hungry, Leave Happy</h2>
+        <div class="visit-grid">
+            <div class="info">
+                <h3>Location</h3>
+                <p>The Oval, Westlands<br>
+                   Junction of Ring Road & Jalaram Road<br>
+                   Nairobi, Kenya</p>
+
+                <h3>Opening Hours</h3>
+                <p>Tuesday – Thursday: 12pm – 10pm<br>
+                   Friday – Sunday: 12pm – 11pm<br>
+                   Monday: Closed</p>
+
+                <h3>Contact</h3>
+                <p>Phone: <a href="tel:+254748506662">+254 748 506 662</a><br>
+                   WhatsApp: <a href="https://wa.me/254748506662">+254 748 506 662</a><br>
+                   Email: hello@five.co.ke</p>
+                   <div class="container my-5 text-center">
+                        <h2>Reserve Your Table at FIVE</h2>
+                        <p>Secure your spot for an unforgettable East African dining experience.</p>
+                        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSffPsQQRMr6m31vPtm7zzM7RLsp3x4MX4zvcQ7fEOTJet66bA/viewform?usp=header" width="100%" height="1200" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+                  </div>
+
+                <a href="https://wa.me/254748506662?text=Hi%20FIVE!%20I'd%20like%20to%20book%20a%20table" class="btn">Book via WhatsApp</a>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.782395982966!2d36.801944614753!3d-1.267584835998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f172f5827f4c9%3A0x9d63b635f1a1a2c8!2sThe%20Oval%2C%20Westlands!5e0!3m2!1sen!2ske!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 FIVE • East African Fusion Restaurant • Nairobi<br>
+        <small>Made with ❤️ for the love of East African food</small></p>
+        <a href="https://wa.me/2547XXXXXXXX" style="position:fixed; bottom:20px; right:20px; background:#25d366; color:white; padding:15px; border-radius:50%; font-size:30px; box-shadow:0 4px 10px rgba(0,0,0,0.3);" target="_blank">📱</a>
+    </footer>
+     
+    <script src="script.js"></script>
+</body>
+</html>

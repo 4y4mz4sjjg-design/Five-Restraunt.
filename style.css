@@ -1,0 +1,215 @@
+/* CSS Variables for East African Fusion Theme */
+:root {
+    --primary: #D2691E;      /* Warm chocolate base */
+    --secondary: #8B4513;    /* Deep saddle brown */
+    --accent: #FF6347;       /* Tomato red for pops */
+    --neutral: #F5DEB3;      /* Sandy beige */
+    --light: #FFF8DC;        /* Soft cream */
+    --dark: #2F1B14;         /* Rich earth dark */
+    --text: #333;            /* Charcoal for readability */
+    --shadow: rgba(139, 69, 19, 0.3); /* Subtle brown shadow */
+}
+
+/* Base Reset & Typography */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    font-family: 'Montserrat', sans-serif; 
+    line-height: 1.6; 
+    color: var(--text); 
+    overflow-x: hidden;
+}
+h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+/* Logo Styling */
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-shadow: 2px 2px 4px var(--shadow);
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.logo::after {
+    content: '';
+    position: absolute;
+    bottom: -0.5rem;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--secondary), var(--accent));
+    border-radius: 2px;
+    opacity: 0.8;
+}
+
+/* Hero Section - Parallax & Modern Interior */
+.hero {
+    min-height: 100vh;
+    background-image: url('https://images.unsplash.com/photo-1552566626-52f8b828add9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Parallax effect */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #e63946;
+    position: relative;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(47,27,20,0.7)); /* Darker overlay with earth tint */
+    z-index: 1;
+}
+.hero > * { position: relative; z-index: 2; }
+.hero h1 { font-size: 4rem; margin-bottom: 1rem; opacity: 0; animation: fadeInUp 1s ease forwards; }
+.tagline { font-size: 1.2rem; margin-bottom: 2rem; max-width: 600px; opacity: 0; animation: fadeInUp 1s ease 0.3s forwards; }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    background: rgba(0,0,0,0.3); /* Subtle backdrop */
+    backdrop-filter: blur(10px); /* Modern blur */
+}
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { color: #06d6a0; text-decoration: none; transition: color 0.3s; }
+.nav-links a:hover { color: var(--accent); }
+
+/* Buttons */
+.btn {
+    background: var(--accent);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: inline-block;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px var(--shadow); }
+.btn.secondary { background: var(--secondary); }
+
+/* Sections */
+.section {
+    padding: 5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.bg-light { background: var(--light); }
+
+/* Pattern Overlay - Subtle Kitenge Texture */
+.pattern-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: url('https://img.rawpixel.com/s3fs-private/rawpixel_images/website_content/v695-batch-4-raya_01-tape.jpg?w=1600&dpr=1&fit=default&crop=default&q=65&vib=3&con=3&usm=15&bg=F4F4F3&ixlib=js-2.2.1&s=earth-tone-kitenge-pattern'); /* Free earth-tone kitenge PNG */
+    opacity: 0.05;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Menu Grid - With Hovers & Animations */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+.menu-card {
+    background: #FFF8DC;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+.menu-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 10px 25px var(--shadow);
+}
+.menu-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.menu-card:hover img { transform: scale(1.05); }
+.menu-card h3 { color: var(--secondary); padding: 1rem; font-size: 1.5rem; }
+.menu-card p { padding: 0 1rem 1rem; }
+.menu-card.full { grid-column: 1 / -1; text-align: center; }
+
+/* Story Section */
+.story-text {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    opacity: 0;
+    animation: fadeInUp 1s ease 0.5s forwards;
+}
+
+/* Visit Grid */
+.visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+.map iframe { width: 100%; height: 400px; border-radius: 10px; }
+
+/* Footer */
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+
+/* Mobile Responsiveness (builds on previous) */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 3rem; }
+    .menu-grid { grid-template-columns: 1fr; }
+    .visit-grid { grid-template-columns: 1fr; }
+    .pattern-overlay { background-size: 200px; } /* Scale pattern on small screens */
+}
+
+/* Scroll Fade-In (for sections) */
+@keyframes fadeInUp { /* Already defined, reuse for JS trigger if needed */
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.dish-img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+.dish-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.dish-img::after {
+  content: "Delicious! 🍲";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.dish-img:hover::after {
+  opacity: 1;
+}
